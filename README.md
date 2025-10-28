@@ -49,7 +49,7 @@ spring:
           github:
             client-id: YOUR_GITHUB_CLIENT_ID
             client-secret: YOUR_GITHUB_CLIENT_SECRET
-
+```
 ### 3️⃣ Run the Application
 mvn spring-boot:run
 
